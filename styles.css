@@ -50,6 +50,8 @@ h2 { font-family: var(--serif); font-weight: 600; font-size: 36px; margin: 0 0 1
 .metrics dd { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
 .points { margin: 0; padding-left: 18px; }
 .points li + li { margin-top: 4px; }
+.source { margin: 16px 0 0; }
+.source a { color: var(--clay); }
 
 @media (max-width: 800px) {
     main { width: auto; padding: 20px 16px 48px; }
