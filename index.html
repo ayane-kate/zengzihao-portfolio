@@ -3,34 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>曾子昊 · 作品集</title>
+    <title>作品集</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar">
-    <a class="mark" href="#top">曾子昊</a>
-    <nav>
-        <a href="#projects">项目</a>
-        <a href="#resume">项目经历</a>
-        <a href="#contact">联系</a>
-    </nav>
-</header>
-
-<main id="top">
-    <section class="hero">
-        <p class="eyebrow">澳门科技大学 · 软件工程 · 2027 届</p>
-        <h1>三个能打开的项目，<br>一段写得清的经历。</h1>
-        <p class="dek">求职方向是前端开发、软件测试和产品运营，意向城市深圳，2027 年 7 月到岗。作品集里放的是健康饮食管理系统、在线图书管理系统和简易聊天室。</p>
-        <p class="note">这是作品集介绍页。页面里的 127.0.0.1 是我电脑上的演示地址，别人打开这条公网链接时，只能浏览介绍，不能直接进入三个项目。</p>
-        <ul class="facts">
-            <li><strong>3</strong><span>可演示项目</span></li>
-            <li><strong>13</strong><span>饮食系统页面</span></li>
-            <li><strong>12</strong><span>图书系统接口</span></li>
-            <li><strong>3</strong><span>聊天房间</span></li>
-        </ul>
-    </section>
-
-    <section id="projects" class="projects">
+<main>
+    <section class="projects">
         <article class="case">
             <div class="case-index">
                 <span>01</span>
@@ -39,7 +17,7 @@
             <div>
                 <p class="kicker">Flask · 前端 / UI / 测试</p>
                 <h2>健康饮食管理系统</h2>
-                <p>软件项目管理实践中的健康饮食 Web 工具。我负责界面、前端页面和功能测试。现有源码在 <code>project/dietweb v0.7</code>。</p>
+                <p>基于 Flask 的健康饮食 Web 应用，负责界面、前端页面和功能测试。覆盖注册登录、个人资料、饮食与饮水记录、日/周营养报告和个性化建议。</p>
                 <dl class="metrics">
                     <div><dt>13</dt><dd>业务页面</dd></div>
                     <div><dt>22</dt><dd>业务路由</dd></div>
@@ -47,11 +25,10 @@
                     <div><dt>7</dt><dd>营养指标</dd></div>
                 </dl>
                 <ul class="points">
-                    <li>注册登录、个人资料、饮食与饮水记录、日/周报告、个性化建议。</li>
-                    <li>饮食记录支持早餐、午餐、晚餐、零食，营养汇总含热量和六类营养素。</li>
-                    <li>DeepSeek 分析食物；同一天的结果会缓存，接口不可用时回退到本地估算。</li>
+                    <li>饮食记录支持早餐、午餐、晚餐、零食，可增删改查。</li>
+                    <li>营养汇总展示热量、蛋白质、脂肪、碳水、纤维、糖、钠。</li>
+                    <li>DeepSeek 分析食物营养，同一天的结果会缓存；接口不可用时回退到本地估算。</li>
                 </ul>
-                <p class="run">本地运行：进入项目目录后执行 <code>python run.py</code>，打开 <a href="http://127.0.0.1:5000">127.0.0.1:5000</a>。需要先注册账号。</p>
             </div>
         </article>
 
@@ -63,7 +40,7 @@
             <div>
                 <p class="kicker">Java · Spring Boot · MySQL</p>
                 <h2>在线图书管理系统</h2>
-                <p>课程源码已丢失。这一版按简历里的技术栈重做，保留图书增删改查、借阅归还和页面，并补上可以核对的接口与测试。</p>
+                <p>基于 Spring Boot 的图书系统，完成图书增删改查、按书名、作者、ISBN 检索，以及借阅与归还。</p>
                 <dl class="metrics">
                     <div><dt>12</dt><dd>REST 接口</dd></div>
                     <div><dt>3</dt><dd>数据表</dd></div>
@@ -71,11 +48,10 @@
                     <div><dt>14</dt><dd>天借期</dd></div>
                 </dl>
                 <ul class="points">
-                    <li>用户、图书、借阅三张表。支持书名、作者、ISBN 检索。</li>
+                    <li>数据表为用户、图书、借阅。</li>
                     <li>无库存不可借，未归还不能重复借，归还后库存回补。</li>
-                    <li>默认用 H2 的 MySQL 兼容模式启动，另有 MySQL 配置可切换。</li>
+                    <li>页面包括登录、注册、馆藏和我的借阅。</li>
                 </ul>
-                <p class="run">本地运行：<code>project/library</code> 里执行 Maven <code>spring-boot:run</code>，打开 <a href="http://127.0.0.1:8080">127.0.0.1:8080</a>。演示账号 <strong>demo / demo123</strong>。</p>
             </div>
         </article>
 
@@ -87,7 +63,7 @@
             <div>
                 <p class="kicker">WebSocket · Node.js · Socket.IO</p>
                 <h2>简易聊天室</h2>
-                <p>课程源码已丢失。这一版用 Node.js 和 Socket.IO 重做实时通信，包含注册登录、多房间和在线用户。</p>
+                <p>使用 Node.js、Express 与 Socket.IO 实现注册登录和多用户实时通信，并同步在线用户。</p>
                 <dl class="metrics">
                     <div><dt>3</dt><dd>聊天房间</dd></div>
                     <div><dt>50</dt><dd>条历史回放</dd></div>
@@ -95,54 +71,13 @@
                     <div><dt>2</dt><dd>端即可演示</dd></div>
                 </dl>
                 <ul class="points">
-                    <li>大厅、学习、闲聊三个房间，消息只在当前房间广播。</li>
-                    <li>进入房间只加载最近 50 条，避免把全部历史推给客户端。</li>
-                    <li>同一用户 3 秒内最多 5 条，用来挡住刷屏。</li>
+                    <li>内置大厅、学习、闲聊三个房间，消息只在当前房间广播。</li>
+                    <li>进入房间只回放最近 50 条。</li>
+                    <li>同一用户 3 秒内最多发送 5 条。</li>
                 </ul>
-                <p class="run">本地运行：<code>project/chatroom</code> 里 <code>npm install</code> 后 <code>npm start</code>，打开 <a href="http://127.0.0.1:3000">127.0.0.1:3000</a>。用两个窗口各注册一个账号。</p>
             </div>
         </article>
     </section>
-
-    <section id="resume" class="resume">
-        <div class="resume-head">
-            <div>
-                <p class="eyebrow">可直接粘贴</p>
-                <h2>项目经历</h2>
-            </div>
-            <button id="copy" type="button">复制全文</button>
-        </div>
-        <pre id="resume-text">健康饮食管理系统｜软件项目管理实践｜前端 / UI / 测试｜2025.03—2025.05
-• 参与基于 Flask 的健康饮食 Web 应用。系统含 6 个数据模型、13 个业务页面、22 个业务路由，覆盖注册登录、个人资料、饮食与饮水记录、日/周营养报告和个性化建议。
-• 负责 UI 与前端页面，完成饮食记录增删改查，支持早餐、午餐、晚餐、零食 4 类餐次；营养汇总展示热量、蛋白质、脂肪、碳水、纤维、糖、钠共 7 项指标。
-• 对接 DeepSeek 做食物营养分析，同一日期的分析结果写入缓存后再读取；接口不可用时回退到本地营养估算。热量目标按身高、体重、年龄、活动水平，以及减重、增重或维持目标计算。
-• 承担注册登录、记录、报告、建议主流程的功能测试，并完成项目报告与汇报。
-
-在线图书管理系统｜Java / Spring Boot / MySQL｜2023.09—2023.12
-• 设计用户、图书、借阅 3 张表，基于 Spring Boot 提供 12 个 REST 接口，完成图书增删改查、按书名/作者/ISBN 检索，以及借阅与归还。
-• 实现库存规则：无库存不可借、同一用户不能重复借阅未归还的书、归还后库存回补，借期 14 天。使用 HTML5、CSS3 完成登录、注册、馆藏、借阅 4 个页面。
-• 数据模型按 MySQL 设计，并保留 MySQL 启动配置；编写 10 个服务层测试，覆盖检索、库存边界、重复借阅和归还回补。
-
-简易聊天室应用｜WebSocket / Node.js｜2022.09—2022.12
-• 使用 JavaScript、Node.js、Express 与 Socket.IO 实现注册登录和多用户实时通信，内置大厅、学习、闲聊 3 个房间，并同步在线用户。
-• 消息落本地存储，进入房间只回放最近 50 条；对单用户限制 3 秒内最多 5 条消息，避免历史消息全量推送和刷屏。</pre>
-        <p class="note">同一份文字也放在 <code>portfolio/项目经历.md</code>。项目 2 和项目 3 是重做的演示版，面试时直接说明即可。</p>
-    </section>
-
-    <section id="contact" class="contact">
-        <div>
-            <p class="eyebrow">Contact</p>
-            <h2>联系</h2>
-            <p>电话 18996153416</p>
-            <p>邮箱 <a href="mailto:1786742692@qq.com">1786742692@qq.com</a></p>
-        </div>
-        <div>
-            <p class="eyebrow">How to run</p>
-            <h2>一起打开</h2>
-            <p>在 <code>portfolio</code> 目录执行 <code>启动演示.ps1</code>，会分别启动饮食系统、图书系统、聊天室和这个页面。</p>
-        </div>
-    </section>
 </main>
-<script src="main.js"></script>
 </body>
 </html>
